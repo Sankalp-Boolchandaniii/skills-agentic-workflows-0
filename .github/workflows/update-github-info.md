@@ -13,7 +13,7 @@ permissions:
   pull-requests: read
 engine:
   id: copilot
-  model: claude-sonnet-4
+  model: sonnet-6x
 tools:
   edit: true
   web-fetch: 
