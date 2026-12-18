@@ -12,7 +12,7 @@ permissions:
   pull-requests: read
 engine:
   id: copilot
-  copilot-sdk: true
+  model: claude-sonnet-4
 tools:
   edit: true
   web-fetch: {}
