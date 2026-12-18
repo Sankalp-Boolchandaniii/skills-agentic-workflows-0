@@ -13,7 +13,7 @@ permissions:
   pull-requests: read
 engine:
   id: copilot
-  model: sonnet-6x
+  model: gpt-5.6-luna
 tools:
   edit: true
   web-fetch: 
