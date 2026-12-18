@@ -15,7 +15,7 @@ engine:
   model: claude-sonnet-4
 tools:
   edit: true
-  web-fetch: {}
+  web-fetch: 
   github:
     mode: gh-proxy
     toolsets: [default]
