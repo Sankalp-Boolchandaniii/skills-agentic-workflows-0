@@ -9,6 +9,7 @@ on:
   skip-if-match: 'is:pr is:open in:title "[github-info] "'
 permissions:
   contents: read
+  issues: read
   pull-requests: read
 engine:
   id: copilot
